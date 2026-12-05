@@ -12,7 +12,7 @@
       <meta name="description" content="Ellie Kim’s documentaries, music performances, and a film in progress about isolation and modern romance." />
     
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville:wght@400;600&amp;display=swap" />
-    <link rel="stylesheet" href="/assets/main.css?v=c3ad5ea3" />
+    <link rel="stylesheet" href="/assets/main.css?v=80d0df14" />
   </head>
   <body>
     <header class="global-nav">
@@ -61,7 +61,7 @@
       
     </div>
     
-    <img class="film-placeholder" src="/assets/images/film-coming-soon.svg" width="960" height="540" alt="Check back soon..." />
+    <div class="film-placeholder"><em>Preparing for upload. Check back soon!</em></div>
     
   </section>
   
@@ -71,7 +71,7 @@
       
     </div>
     
-    <img class="film-placeholder" src="/assets/images/film-coming-soon.svg" width="960" height="540" alt="Check back soon..." />
+    <div class="film-placeholder"><em>Preparing for upload. Check back soon!</em></div>
     
   </section>
   
@@ -79,10 +79,16 @@
   <section class="film-stills" aria-labelledby="film-in-progress">
     <h2 id="film-in-progress">Work in progress</h2>
     <p>A documentary about social isolation and the difficulty of finding intimacy in modern life.</p>
-    <div class="stills-grid">
-      <img class="film-placeholder" src="/assets/images/film-coming-soon.svg" width="960" height="540" alt="Check back soon..." />
-      <img class="film-placeholder" src="/assets/images/film-coming-soon.svg" width="960" height="540" alt="Check back soon..." />
-    </div>
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+      <defs>
+        <filter id="film-still-detail" color-interpolation-filters="sRGB">
+          <feConvolveMatrix order="3" kernelMatrix="0 -0.09 0  -0.09 1.36 -0.09  0 -0.09 0" preserveAlpha="true" />
+        </filter>
+      </defs>
+    </svg>
+    <a class="film-still" href="/assets/images/work-in-progress-still.jpg" aria-label="Open the full-resolution documentary still">
+      <img src="/assets/images/work-in-progress-still.jpg" width="2922" height="1536" loading="lazy" decoding="async" alt="Stacks of cards and a microphone sit on a desk beneath two monitors displaying fantasy artwork." />
+    </a>
   </section>
 </div>
 
