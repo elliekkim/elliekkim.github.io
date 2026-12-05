@@ -464,6 +464,8 @@ a:focus {
   width: 100%;
   height: auto;
   border-radius: 0.3rem;
+}
+.film-still--desk img {
   filter: url("#film-still-detail") brightness(1.1) contrast(1.045) saturate(1.07);
 }
 
