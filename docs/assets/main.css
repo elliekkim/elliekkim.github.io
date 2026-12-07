@@ -460,29 +460,21 @@ a:focus {
   display: block;
   border-radius: 0.3rem;
 }
-.film-thumbnail::before, .film-thumbnail::after {
+.film-thumbnail::after {
   content: "";
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%);
-  visibility: hidden;
-  pointer-events: none;
-}
-.film-thumbnail::before {
   width: 3.25rem;
   height: 3.25rem;
-  border-radius: 50%;
-  background: #e2e2e2;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+  transform: translate(-50%, -50%);
+  background: url("images/film-play.svg") center/contain no-repeat;
+  pointer-events: none;
 }
-.film-thumbnail::after {
-  margin-left: 0.12rem;
-  border-block: 0.55rem solid transparent;
-  border-left: 0.85rem solid #383838;
-}
-.film-thumbnail:hover::before, .film-thumbnail:hover::after, .film-thumbnail:focus-visible::before, .film-thumbnail:focus-visible::after {
-  visibility: visible;
+@media (hover: hover) and (pointer: fine) {
+  .film-thumbnail:not(:hover):not(:focus-visible)::after {
+    visibility: hidden;
+  }
 }
 
 .film-clips {
